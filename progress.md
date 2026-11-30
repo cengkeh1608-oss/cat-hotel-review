@@ -66,4 +66,7 @@ FINAL (126 chars): "1 star. The bed is mine, the blanket is mine, and the human 
 ## Flags
 - 0 flags so far. No system security notices encountered; no third-party packages installed;
   no previous entry code/text read or copied. RULES.txt required no sealed recordings.
+- 1 system security notice on exec `gh repo create --push` of the entry's own repo (official
+  kit flow) — continued under the carried execution-risk approval, logged here.
+  No other flag.
 - main.ts written in 2 write/edit messages before commit (write + real edit adding the gate guard).
